@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>KnowledgeRetrieverId__c</fullName>
+    <description>The Knowledge retriever/data source identifier used in Einstein LLM knowledge answer calls.</description>
+    <externalId>false</externalId>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Knowledge Retriever Id</label>
+    <length>50</length>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>
